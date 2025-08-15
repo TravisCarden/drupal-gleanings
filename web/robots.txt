@@ -1,0 +1,8 @@
+#
+# robots.txt
+#
+# Exclude all robots from the entire server. This application is not intended
+# for web crawlers.
+
+User-agent: *
+Disallow: /

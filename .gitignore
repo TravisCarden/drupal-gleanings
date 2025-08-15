@@ -1,0 +1,74 @@
+# Ignore managed dependencies and vendor code.
+/recipes
+/vendor
+/web/core
+/web/libraries
+/web/modules/contrib
+/web/profiles/contrib
+/web/sites/*/modules/contrib
+/web/sites/*/profiles/contrib
+/web/sites/*/themes/contrib
+/web/themes/contrib
+node_modules
+
+# Ignore local settings.
+/.editorconfig
+/.env*
+/phpcs.xml
+/phpunit.xml
+/web/sites/development.services.yml
+local.settings.php
+settings.local.php
+
+# Ignore user-generated content.
+/files-private
+/web/files
+/web/sites/*/files
+/web/sites/*/private
+
+# Ignore files generated at runtime.
+/web/sites/simpletest
+
+# Ignore user-specific and high churn PhpStorm files.
+/.idea/*
+!/.idea/.gitignore
+!/.idea/.name
+!/.idea/dictionaries/project.xml
+!/.idea/drupal-gleanings.iml
+!/.idea/runConfigurations/
+!/.idea/runConfigurations/*
+!/.idea/scopes/
+!/.idea/scopes/*
+
+# Ignore system files.
+.DS_Store
+
+# Ignore example files.
+/web/sites/example.*
+
+# Ignore unnecessary documentation files.
+/recipes/README.txt
+/web/*/README.txt
+/web/CHANGELOG.txt
+/web/COPYRIGHT.txt
+/web/LICENSE.txt
+/web/UPGRADE.txt
+
+# Merge `docroot/.gitignore` rules.
+/web/.csslintrc
+/web/.eslintignore
+/web/.eslintrc.json
+/web/.ht.router.php
+/web/autoload.php
+/web/example.gitignore
+/web/index.php
+/web/INSTALL.txt
+/web/README.md
+/web/update.php
+
+# Ignore one-time default configuration files.
+/web/sites/default/default.services.yml
+/web/sites/default/default.settings.php
+
+# Ignore Windows-specific files.
+/web/web.config
